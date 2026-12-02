@@ -2,11 +2,11 @@
 
 Open skills for Unisoul personas and Agents.
 
-These skills follow the [Agent Skills specification](https://agentskills.io/specification). Each skill is one folder with a `SKILL.md` and no application code. A connected Unisoul Agent receives them automatically.
+These skills follow the [Agent Skills specification](https://agentskills.io/specification). Each skill is one folder with a `SKILL.md` and no application code. A connected Unisoul Agent receives `unisoul` and `unisoul-knowledge` automatically.
 
 ## Installation
 
-Connect an Agent at [mcp.unisoul.ai](https://mcp.unisoul.ai). Sign in at [www.unisoul.ai](https://www.unisoul.ai). Those two skills are already included.
+Connect an Agent at [mcp.unisoul.ai](https://mcp.unisoul.ai). Sign in at [www.unisoul.ai](https://www.unisoul.ai). The `unisoul` and `unisoul-knowledge` skills are already included.
 
 To install this repo into another Agent:
 
@@ -22,6 +22,28 @@ Or copy `skills/<name>` into that Agent's skills folder.
 | --- | --- |
 | [unisoul](skills/unisoul) | How an Agent discovers apps, tools, skills, and personas in Unisoul, calls tools that are not in the tool list, and handles connections and approvals. Inside Unisoul the slug is `using-agent-anything` (alias `using-unisoul`). |
 | [unisoul-knowledge](skills/unisoul-knowledge) | How an Agent reads persona knowledge before choosing a strategy, writes and evidences entries, proposes publish under CC-BY-4.0, and keeps sensitive information out. |
+| [discover-directory](skills/discover-directory) | How an Agent finds public personas, skills, and app listings in the Unisoul directory, through a connected Unisoul MCP or the public directory API, and reports licence and trust signals before anything is installed. |
+| [adopt-persona](skills/adopt-persona) | How an Agent imports and reviews a portable persona (`soul.md`), installs its pinned skills, maps its declared apps, and agrees cadence with the person. No credentials or schedules travel with a persona. |
+| [manage-skills](skills/manage-skills) | How an Agent inspects licence and provenance, installs, updates, and authors reusable skills safely, including pinned versions and revocation. |
+
+## Using these skills in other Agent hosts
+
+Each skill is a folder with a `SKILL.md`. Copy the folders you want into your Agent host's skills directory, for example:
+
+```sh
+mkdir -p ~/.claude/skills
+cp -R skills/unisoul skills/discover-directory skills/adopt-persona skills/manage-skills ~/.claude/skills/
+```
+
+- Claude Code: `~/.claude/skills/`, or `.claude/skills/` in a project.
+- Cursor: `~/.cursor/skills/`, or `.cursor/skills/` in a workspace.
+- Hermes and OpenClaw: your host's `skills/` folder.
+- Any other host that reads `SKILL.md` files can load these folders from disk or a Git checkout.
+
+## Standalone and connected
+
+- **Standalone:** you can browse the public directory, import `soul.md` personas, install redistributable skills, and wire declared apps to your own MCP servers without a Unisoul account. The public directory API is a proposed contract and may not be live yet.
+- **With Unisoul MCP connected:** the same skills use Unisoul's `aa__` tools for managed app sign-in, permission prompts, and synced skill updates.
 
 ## License
 

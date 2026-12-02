@@ -7,6 +7,12 @@ description: How any Agent discovers apps, tools, skills, and personas in Unisou
 
 Unisoul is this person's connection hub for outside apps, skills, and personas. Every connected Agent gets this skill by default.
 
+## Connect an Agent host
+
+- **Already connected?** Look for `aa__` platform tools in the session. If present, call `aa__whoami` or `aa__apps_status` to confirm the workspace, connected apps, and any app that needs to sign in again.
+- **Not connected yet?** Guide the person to add the Unisoul remote MCP server (`https://mcp.unisoul.ai`) in their host's MCP settings and sign in through the browser: add a remote HTTP server in Claude Code, use **Settings → MCP** in Cursor, or configure a Streamable HTTP remote MCP server in Hermes, OpenClaw, and other hosts. Reload the session so the `aa__` tools appear.
+- **Prefer not to use Unisoul?** Personas and skills still work locally. The person can wire declared apps to their own MCP servers.
+
 ## Discover apps, tools, skills, and personas
 
 - **Apps**: Call `aa__find_app` first before using a native connector, the browser, or asking for credentials. Call `aa__apps_status` to check workspace connections, grant state, and reconnect needs.
@@ -45,5 +51,9 @@ Some hosts keep a compact `tools/list`, and connected apps can change during a s
 - **`needs_connect` (not connected)**: Call `aa__connect_app` with the app `slug` to mint a signed browser Connect link. If an existing app needs sign-in again, call `aa__reconnect_app`.
 - **`needs_grant` (connected, not granted to this Agent)**: Call `aa__grant_app` with the app `slug` to mint a signed browser confirm link. If the person declines, do not ask again unless they bring it up.
 - **Waiting for approval**: Share the `approve_url` with the person. Once they approve, retry the exact same tool call with the exact same arguments. Check state with `aa__approval_status` (read-only; it cannot approve).
+
+- **Separate trust boundaries**: Never forward a Unisoul MCP bearer token to any other server.
+
+For browsing public personas and skills, see `discover-directory`. To adopt a persona, see `adopt-persona`. To inspect, install, or author skills, see `manage-skills`.
 
 Say Agent when you talk about this product.
