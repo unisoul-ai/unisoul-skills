@@ -1,0 +1,49 @@
+---
+name: Using Unisoul
+description: How any Agent discovers apps, tools, skills, and personas in Unisoul, calls unlisted tools via aa__search_tools and aa__call_tool, and handles approvals and connections.
+---
+
+# Using Unisoul
+
+Unisoul is this person's connection hub for outside apps, skills, and personas. Every connected Agent gets this skill by default.
+
+## Discover apps, tools, skills, and personas
+
+- **Apps**: Call `aa__find_app` first before using a native connector, the browser, or asking for credentials. Call `aa__apps_status` to check workspace connections, grant state, and reconnect needs.
+- **Tools**: Call `aa__search_tools` with a `query` and optional app `slug`. Each result includes the full `input_schema` and the app's `connection_status` (`connected`, `needs_connect`, or `needs_grant`).
+- **Skills**: Call `aa__list_skills` for this person's library (`scope=mine`, `directory`, or `all`) or `aa__search_skills` for ranked search.
+- **Personas**: Call `aa__list_personas` to see existing personas and `aa__get_persona` to inspect one.
+
+## Call tools not in your tool list
+
+Some hosts keep a compact `tools/list`, and connected apps can change during a session. Any granted tool is still callable:
+
+1. Call `aa__search_tools` to find the public tool name (`{namespace}__tool`), its `connection_status`, and its full `input_schema`.
+2. When `connection_status` is `connected`, call `aa__call_tool` with `{ "name": "{namespace}__tool", "arguments": { ... } }` matching `input_schema`.
+3. `aa__call_tool` uses the exact same allowlist, permissions, approval queue, and audit trail as a direct tool call.
+
+## Work with stored skills
+
+- Read a skill's files with `aa__get_skill`.
+- Save a new or updated `SKILL.md` to this person's private library with `aa__save_skill`. Newer versions stay pinned until approved in My skills.
+- Resolve a skill's source repo and commit with `aa__resolve_skill_source`.
+- Ingest public skills from GitHub, `marketplace.json`, `skills.sh`, or a local batch with `aa__ingest_skills`, and poll queued jobs with `aa__skill_ingest_status`.
+
+## Build, manage, and apply personas
+
+- Save any local skill first with `aa__save_skill`.
+- Call `aa__build_persona` to assemble a draft from a mission, at least one skill, a soul (how the Agent uses those skills), optional apps, and knowledge when the persona has reusable judgment. Ask targeted questions for any missing item — never guess or use placeholders. Drafts never auto-publish. Pass that judgment as `knowledge` markdown, and include a `## Knowledge` section in the soul that points at `KNOWLEDGE.md`. Follow the `unisoul-knowledge` skill before writing entries.
+- Update a persona with `aa__update_persona`.
+- Publish a completed draft with `aa__publish_persona`. Nothing becomes public until the person confirms via the signed approval link. If private skills are attached, the confirm page lets the person consent to adding them to the public directory per skill or all at once.
+- Check Connect and grant readiness for a persona's apps with `aa__resolve_persona_apps`.
+- Install a persona's pinned skills for this Agent with `aa__apply_persona`.
+- Read persona knowledge with `aa__knowledge` (`index`, `search`, or `get`). It is a core tool, so a fresh connect lists it. Write a private entry with `aa__knowledge_write`. Pin entries on an existing persona with `aa__update_persona` (`knowledge` markdown, or `knowledge_ids` to promote your overlay entries after they pass the publish checks). The full guide is `unisoul-knowledge`, which every connected Agent also receives.
+
+## Handle missing connections, permissions, and approvals
+
+- **Never ask the user for API keys, tokens, or passwords.**
+- **`needs_connect` (not connected)**: Call `aa__connect_app` with the app `slug` to mint a signed browser Connect link. If an existing app needs sign-in again, call `aa__reconnect_app`.
+- **`needs_grant` (connected, not granted to this Agent)**: Call `aa__grant_app` with the app `slug` to mint a signed browser confirm link. If the person declines, do not ask again unless they bring it up.
+- **Waiting for approval**: Share the `approve_url` with the person. Once they approve, retry the exact same tool call with the exact same arguments. Check state with `aa__approval_status` (read-only; it cannot approve).
+
+Say Agent when you talk about this product.
