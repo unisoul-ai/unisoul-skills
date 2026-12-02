@@ -1,0 +1,26 @@
+This skill paraphrases methods from the following third-party works.
+It is not a verbatim copy of those files. See the Sources section in SKILL.md
+for the specific upstream paths.
+
+1. HyperFrames story-design, story-spine, and script-format references
+   Repository: https://github.com/heygen-com/hyperframes
+   License: Apache License 2.0
+   Copyright: HeyGen and contributors, as stated in that repository.
+
+2. SuperCMO writing-video-scripts skill (timing budget, hook-first, monologue-then-split)
+   Repository: https://github.com/SupercmoHQ/superCMO-skills
+   License: Apache License 2.0
+   Copyright (c) 2026 Kshitiz Kumar
+   See also NOTICE in that repository.
+
+3. marketingskills copywriting, AI-tells blacklist, and ad-creative hook system
+   Repository: https://github.com/coreyhaines31/marketingskills
+   License: MIT License
+   Copyright (c) 2025 Corey Haines
+
+Apache-2.0 and MIT are permissive licences and are compatible with
+redistribution of this paraphrased skill under the repository CC-BY-4.0
+licence, provided these notices and the original licence terms are kept.
+
+The Apache License 2.0 is available at https://www.apache.org/licenses/LICENSE-2.0
+The MIT License text is included in the marketingskills repository.
