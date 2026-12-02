@@ -1,0 +1,27 @@
+This skill is an original orchestration pipeline. It links to third-party
+skills and docs and tells the Agent to load them; it does not vendor or
+fork those files.
+
+Referenced projects:
+
+1. HyperFrames skills and guides (route, Figma import, creative QA, faceless explainer)
+   Repository: https://github.com/heygen-com/hyperframes
+   License: Apache License 2.0
+   Copyright: HeyGen and contributors, as stated in that repository.
+
+2. Anthropic frontend-design skill (linked for anti-generic visual critique)
+   Repository: https://github.com/anthropics/skills
+   License: The repository README states that many skills, including the
+   public Agent Skills collection, are open source under Apache 2.0.
+   This skill only links to frontend-design; it does not copy that file.
+
+3. Figma MCP server guide skills (figma-use, figma-generate-design)
+   Repository: https://github.com/figma/mcp-server-guide
+   License: No LICENSE file was present at the repository root when checked
+   on 2026-12-02. This skill only links to those documents; it does not copy
+   them. Do not vendor Figma skill text into this repository until a licence
+   that permits that redistribution is confirmed.
+
+Apache-2.0 material that is only linked, not copied, does not need to be
+re-licensed here. The original orchestration text in SKILL.md is licensed
+under this repository's CC-BY-4.0 licence.

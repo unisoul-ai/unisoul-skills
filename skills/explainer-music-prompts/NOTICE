@@ -1,0 +1,17 @@
+This skill is an original orchestrator. It does not vendor the music-composition
+library. It tells an Agent to read that library from its public repository or
+from a local checkout.
+
+Music Composition Agent Skill
+Repository: https://github.com/sjy051/music-composition
+Documentation and skill content: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+Code in scripts/: MIT License
+Copyright (c) 2026 SJY051 and contributors
+
+Recommended attribution (from that repository's LICENSE.md):
+
+    Based on “Music Composition Agent Skill”, licensed under CC BY 4.0.
+
+CC-BY-4.0 is compatible with this repository's CC-BY-4.0 licence. If you
+include or adapt files from the library itself, keep that project's
+attribution, licence notice, and indication of changes.
