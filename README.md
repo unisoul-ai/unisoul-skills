@@ -1,8 +1,10 @@
 # Unisoul skills
 
-Open skills for Unisoul personas and Agents.
+Open skills that teach Agents to use Unisoul.
 
 These skills follow the [Agent Skills specification](https://agentskills.io/specification). Each skill is one folder with a `SKILL.md` and no application code. A connected Unisoul Agent receives `unisoul` and `unisoul-knowledge` automatically.
+
+Persona skills authored by Unisoul live in a separate repository, [unisoul-persona-skills](https://github.com/unisoul-ai/unisoul-persona-skills). This repository stays scoped to skills that teach Agents to use Unisoul.
 
 ## Installation
 
