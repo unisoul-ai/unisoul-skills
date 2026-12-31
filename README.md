@@ -22,7 +22,7 @@ Or copy `skills/<name>` into that Agent's skills folder.
 
 | Skill | Description |
 | --- | --- |
-| [unisoul](skills/unisoul) | How an Agent discovers apps, tools, skills, and personas in Unisoul, calls tools that are not in the tool list, and handles connections and approvals. Inside Unisoul the slug is `using-agent-anything` (alias `using-unisoul`). |
+| [unisoul](skills/unisoul) | How an Agent discovers apps, tools, skills, and personas in Unisoul, calls tools that are not in the tool list, keeps plans, tasks and docs in Knowledge and Projects, and handles connections and approvals. Inside Unisoul the slug is `using-agent-anything` (alias `using-unisoul`). |
 | [unisoul-knowledge](skills/unisoul-knowledge) | How an Agent reads persona knowledge before choosing a strategy, writes and evidences entries, proposes publish under CC-BY-4.0, and keeps sensitive information out. |
 | [discover-directory](skills/discover-directory) | How an Agent finds public personas, skills, and app listings in the Unisoul directory, through a connected Unisoul MCP or the public directory API, and reports licence and trust signals before anything is installed. |
 | [adopt-persona](skills/adopt-persona) | How an Agent imports and reviews a portable persona (`soul.md`), installs its pinned skills, maps its declared apps, and agrees cadence with the person. No credentials or schedules travel with a persona. |
