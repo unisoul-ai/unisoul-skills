@@ -43,6 +43,8 @@ The [Unisoul plugin](plugins/unisoul/README.md) for Claude Code and Cursor bundl
 
 For Cursor, and to turn on the reminders, see the [plugin README](plugins/unisoul/README.md).
 
+[Unisoul Lite](plugins/unisoul-lite/README.md) is the same plugin without hooks. Install it in Claude Code with `/plugin install unisoul-lite@unisoul`. Install only one of the two plugins, because both connect the same MCP server.
+
 ## Using these skills in other Agent hosts
 
 Each skill is a folder with a `SKILL.md`. Copy the folders you want into your Agent host's skills directory, for example:
@@ -64,4 +66,8 @@ cp -R skills/unisoul skills/discover-directory skills/adopt-persona skills/manag
 
 ## License
 
-[CC-BY-4.0](LICENSE).
+The repository is licensed under [CC-BY-4.0](LICENSE), including the skills in the root [`skills/`](skills) folder, except for the plugin folders.
+
+Everything in [`plugins/unisoul/`](plugins/unisoul/LICENSE) and [`plugins/unisoul-lite/`](plugins/unisoul-lite/LICENSE) is licensed under the MIT License, Copyright (c) 2027 Braiv Tech Pty Ltd. This includes the skill copies bundled inside those plugin folders. The original skills in the root `skills/` folder remain CC-BY-4.0.
+
+Third-party Lucide skill glyphs retain their own notices: [`plugins/unisoul/assets/skills/LICENSE-lucide.txt`](plugins/unisoul/assets/skills/LICENSE-lucide.txt), also included in Unisoul Lite.

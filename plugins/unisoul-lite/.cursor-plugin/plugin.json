@@ -1,0 +1,17 @@
+{
+  "name": "unisoul-lite",
+  "displayName": "Unisoul Lite",
+  "version": "0.1.2",
+  "description": "Connect an Agent to Unisoul: shared Knowledge and Projects, handoffs, standups and digests.",
+  "author": {
+    "name": "Unisoul"
+  },
+  "logo": "assets/unisoul-plugin-icon-dark.svg",
+  "homepage": "https://www.unisoul.ai",
+  "repository": "https://github.com/unisoul-ai/unisoul-skills",
+  "license": "MIT",
+  "keywords": ["unisoul", "knowledge", "projects", "handoff", "standup", "mcp"],
+  "skills": "./skills/",
+  "commands": "./commands/",
+  "mcpServers": "./mcp.json"
+}
