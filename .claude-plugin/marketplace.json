@@ -1,0 +1,15 @@
+{
+  "name": "unisoul",
+  "description": "Plugins that connect an Agent to Unisoul.",
+  "owner": {
+    "name": "Unisoul",
+    "url": "https://www.unisoul.ai"
+  },
+  "plugins": [
+    {
+      "name": "unisoul",
+      "source": "./plugins/unisoul",
+      "description": "Connect an Agent to Unisoul: shared Knowledge and Projects, handoffs, standups and digests."
+    }
+  ]
+}

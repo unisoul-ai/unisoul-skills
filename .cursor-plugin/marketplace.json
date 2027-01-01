@@ -1,0 +1,16 @@
+{
+  "name": "unisoul",
+  "owner": {
+    "name": "Unisoul"
+  },
+  "metadata": {
+    "description": "Plugins that connect an Agent to Unisoul."
+  },
+  "plugins": [
+    {
+      "name": "unisoul",
+      "source": "./plugins/unisoul",
+      "description": "Connect an Agent to Unisoul: shared Knowledge and Projects, handoffs, standups and digests."
+    }
+  ]
+}

@@ -24,9 +24,22 @@ Or copy `skills/<name>` into that Agent's skills folder.
 | --- | --- |
 | [unisoul](skills/unisoul) | How an Agent discovers apps, tools, skills, and personas in Unisoul, calls tools that are not in the tool list, keeps plans, tasks and docs in Knowledge and Projects, and handles connections and approvals. Inside Unisoul the slug is `using-agent-anything` (alias `using-unisoul`). |
 | [unisoul-knowledge](skills/unisoul-knowledge) | How an Agent reads persona knowledge before choosing a strategy, writes and evidences entries, proposes publish under CC-BY-4.0, and keeps sensitive information out. |
+| [unisoul-collaboration](skills/unisoul-collaboration) | How an Agent works from a shared Unisoul project: orients on it, syncs changes, records decisions and blockers, and hands off or picks up unfinished work. |
+| [unisoul-standup](skills/unisoul-standup) | How an Agent writes a daily standup or weekly digest for one or more projects from Unisoul data only, with a link on every line. |
 | [discover-directory](skills/discover-directory) | How an Agent finds public personas, skills, and app listings in the Unisoul directory, through a connected Unisoul MCP or the public directory API, and reports licence and trust signals before anything is installed. |
 | [adopt-persona](skills/adopt-persona) | How an Agent imports and reviews a portable persona (`soul.md`), installs its pinned skills, maps its declared apps, and agrees cadence with the person. No credentials or schedules travel with a persona. |
 | [manage-skills](skills/manage-skills) | How an Agent inspects licence and provenance, installs, updates, and authors reusable skills safely, including pinned versions and revocation. |
+
+## Plugin
+
+The [Unisoul plugin](plugins/unisoul/README.md) for Claude Code and Cursor bundles the Unisoul MCP server, four of these skills, the `project`, `sync`, `handoff`, `standup` and `digest` commands, and optional reminders that are off by default. In Claude Code:
+
+```text
+/plugin marketplace add unisoul-ai/unisoul-skills
+/plugin install unisoul@unisoul
+```
+
+For Cursor, and to turn on the reminders, see the [plugin README](plugins/unisoul/README.md).
 
 ## Using these skills in other Agent hosts
 

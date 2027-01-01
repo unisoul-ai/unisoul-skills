@@ -1,0 +1,28 @@
+{
+  "description": "Opt-in Unisoul reminders. Silent unless the person turns them on; see README.md.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/session-start.sh\" claude",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/session-stop.sh\" claude",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
