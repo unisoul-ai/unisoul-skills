@@ -10,6 +10,11 @@
       "name": "unisoul",
       "source": "./plugins/unisoul",
       "description": "Connect an Agent to Unisoul: shared Knowledge and Projects, handoffs, standups and digests."
+    },
+    {
+      "name": "unisoul-lite",
+      "source": "./plugins/unisoul-lite",
+      "description": "Connect an Agent to Unisoul: shared Knowledge and Projects, handoffs, standups and digests. Same as Unisoul, without hooks."
     }
   ]
 }

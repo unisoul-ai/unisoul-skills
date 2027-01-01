@@ -22,6 +22,8 @@ Start a new session or run `/reload-plugins`. Then run `/mcp`, choose the `uniso
 
 To try it from a checkout without installing: `claude --plugin-dir ./plugins/unisoul`.
 
+For the same plugin without hooks, install [Unisoul Lite](../unisoul-lite/README.md) with `/plugin install unisoul-lite@unisoul`. Install only one of the two, because both connect the same MCP server.
+
 ## Install in Cursor
 
 **Local plugin folder.** Copy the plugin into Cursor's local plugins folder:
@@ -113,8 +115,12 @@ scripts/check-plugin-skills.sh --write   # refresh the copies
 scripts/check-plugin-skills.sh           # fail if a copy differs
 ```
 
+`plugins/unisoul-lite/` is generated from this folder without hooks. Don't edit it directly; the same script refreshes or checks it. Regenerate it after changing this plugin.
+
 Raise `version` in both `.claude-plugin/plugin.json` and `.cursor-plugin/plugin.json` with each release. Claude Code keeps people on the version they installed until it changes.
 
 ## License
 
-[CC-BY-4.0](../../LICENSE).
+Everything in this plugin folder is licensed under the [MIT License](LICENSE), Copyright (c) 2027 Braiv Tech Pty Ltd, including the bundled copies of the skills in `skills/`.
+
+The rest of the repository, including the original skills in the root `skills/` folder, is licensed under [CC-BY-4.0](../../LICENSE). Third-party Lucide skill glyphs retain their own [licence notices](assets/skills/LICENSE-lucide.txt).

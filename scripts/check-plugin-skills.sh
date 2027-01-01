@@ -2,6 +2,7 @@
 # The plugin ships copies of some skills. skills/ is the source of truth.
 #   scripts/check-plugin-skills.sh          fail if a copy differs from skills/
 #   scripts/check-plugin-skills.sh --write  refresh the copies from skills/
+# It also generates or checks plugins/unisoul-lite from plugins/unisoul (requires python3).
 set -eu
 
 cd "$(dirname "$0")/.."
@@ -15,6 +16,7 @@ case "${1:-}" in
       rm -rf "${target:?}/$name"
       cp -R "skills/$name" "$target/$name"
     done
+    python3 scripts/sync-plugin-lite.py --write
     ;;
   '') ;;
   *)
@@ -42,3 +44,4 @@ if [ "$failed" -ne 0 ]; then
   exit 1
 fi
 echo "Plugin skills match skills/."
+python3 scripts/sync-plugin-lite.py
