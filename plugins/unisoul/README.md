@@ -1,5 +1,7 @@
 # Unisoul plugin for Claude Code and Cursor
 
+![Unisoul plugin icon](assets/unisoul-plugin-icon-dark-96.png)
+
 Connects an Agent to [Unisoul](https://www.unisoul.ai) and teaches it to work from shared Knowledge and Projects.
 
 | Part | What you get |
@@ -50,6 +52,17 @@ Restart Cursor, then sign in to the `unisoul` server in Cursor's MCP settings. S
 
 2. Copy the folders in `skills/` to `~/.cursor/skills/`.
 3. Copy the files in `commands/` to `~/.cursor/commands/`.
+
+## Included skills and icons
+
+| Skill | Small icon, light | Small icon, dark |
+| --- | --- | --- |
+| unisoul | ![Using Unisoul, light](assets/skills/small/unisoul-skill-using-unisoul-light-small.png) | ![Using Unisoul, dark](assets/skills/small/unisoul-skill-using-unisoul-dark-small.png) |
+| unisoul-collaboration | ![Collaboration, light](assets/skills/small/unisoul-skill-collaboration-light-small.png) | ![Collaboration, dark](assets/skills/small/unisoul-skill-collaboration-dark-small.png) |
+| unisoul-knowledge | ![Knowledge, light](assets/skills/small/unisoul-skill-knowledge-light-small.png) | ![Knowledge, dark](assets/skills/small/unisoul-skill-knowledge-dark-small.png) |
+| unisoul-standup | ![Standup, light](assets/skills/small/unisoul-skill-standup-light-small.png) | ![Standup, dark](assets/skills/small/unisoul-skill-standup-dark-small.png) |
+
+Light and dark versions of the plugin and skill icons are shown in the [icon collection](assets/README.md).
 
 ## Commands
 

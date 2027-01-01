@@ -1,11 +1,12 @@
 {
   "name": "unisoul",
   "displayName": "Unisoul",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Connect an Agent to Unisoul: shared Knowledge and Projects, handoffs, standups and digests.",
   "author": {
     "name": "Unisoul"
   },
+  "logo": "assets/unisoul-plugin-icon-dark.svg",
   "homepage": "https://www.unisoul.ai",
   "repository": "https://github.com/unisoul-ai/unisoul-skills",
   "license": "CC-BY-4.0",
