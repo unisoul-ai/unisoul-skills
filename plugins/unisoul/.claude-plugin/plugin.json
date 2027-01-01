@@ -1,0 +1,15 @@
+{
+  "name": "unisoul",
+  "displayName": "Unisoul",
+  "version": "0.1.0",
+  "description": "Connect an Agent to Unisoul: shared Knowledge and Projects, handoffs, standups and digests.",
+  "author": {
+    "name": "Unisoul",
+    "url": "https://www.unisoul.ai"
+  },
+  "homepage": "https://www.unisoul.ai",
+  "repository": "https://github.com/unisoul-ai/unisoul-skills",
+  "privacyPolicyUrl": "https://www.unisoul.ai/privacy",
+  "license": "CC-BY-4.0",
+  "keywords": ["unisoul", "knowledge", "projects", "handoff", "standup", "mcp"]
+}
