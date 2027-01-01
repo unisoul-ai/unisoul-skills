@@ -1,5 +1,7 @@
 # Unisoul skills
 
+![Unisoul plugin icon](plugins/unisoul/assets/unisoul-plugin-icon-dark-96.png)
+
 Open skills that teach Agents to use Unisoul.
 
 These skills follow the [Agent Skills specification](https://agentskills.io/specification). Each skill is one folder with a `SKILL.md` and no application code. A connected Unisoul Agent receives `unisoul` and `unisoul-knowledge` automatically.

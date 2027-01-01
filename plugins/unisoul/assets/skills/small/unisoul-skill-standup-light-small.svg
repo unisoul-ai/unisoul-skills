@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024" fill="none">
+ <rect width="1024" height="1024" fill="#EAF5F1" />
+ <g transform="translate(-736.780 -1127.024) scale(2.43902)">
+  <g>
+   <path d="M512 540V628" stroke-width="33" stroke-linecap="round" stroke-linejoin="round" stroke="#087A60" />
+   <path d="M570.667 745.333C570.667 729.774 564.486 714.852 553.484 703.85C542.482 692.848 527.56 686.667 512 686.667C496.441 686.667 481.519 692.848 470.517 703.85C459.514 714.852 453.333 729.774 453.333 745.333" stroke-width="33" stroke-linecap="round" stroke-linejoin="round" stroke="#087A60" />
+   <path d="M615.693 641.64L595.013 662.32" stroke-width="33" stroke-linecap="round" stroke-linejoin="round" stroke="#087A60" />
+   <path d="M365.333 745.333H394.667" stroke-width="33" stroke-linecap="round" stroke-linejoin="round" stroke="#087A60" />
+   <path d="M629.333 745.333H658.667" stroke-width="33" stroke-linecap="round" stroke-linejoin="round" stroke="#087A60" />
+   <path d="M658.667 804H365.333" stroke-width="33" stroke-linecap="round" stroke-linejoin="round" stroke="#087A60" />
+   <path d="M408.307 641.64L428.987 662.32" stroke-width="33" stroke-linecap="round" stroke-linejoin="round" stroke="#087A60" />
+   <path d="M468 584L512 540L556 584" stroke-width="33" stroke-linecap="round" stroke-linejoin="round" stroke="#087A60" />
+  </g>
+ </g>
+</svg>
